@@ -132,6 +132,12 @@ abstract class ReviewRequestLocalizations {
   /// In en, this message translates to:
   /// **'Don\'t show again'**
   String get noMoreDisplay;
+
+  /// No description provided for @reviewCannotOpened.
+  ///
+  /// In en, this message translates to:
+  /// **'Access to the App Store failed. Please check your internet connection and try again.'**
+  String get reviewCannotOpened;
 }
 
 class _ReviewRequestLocalizationsDelegate extends LocalizationsDelegate<ReviewRequestLocalizations> {

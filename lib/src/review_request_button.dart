@@ -1,5 +1,7 @@
 import 'dart:io';
+import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
+import 'package:fluttertoast/fluttertoast.dart';
 import 'package:in_app_review/in_app_review.dart';
 import '../l10n/generated/review_request_localizations.dart';
 
@@ -30,6 +32,13 @@ class ReviewRequestButton extends StatelessWidget {
   }
 
   Future<void> _reviewRequest(BuildContext context) async {
+
+    //[0.5.0]check network connection
+    final connectivityResult = await (Connectivity().checkConnectivity());
+    if (connectivityResult.contains(ConnectivityResult.none)) {
+      Fluttertoast.showToast(msg: ReviewRequestLocalizations.of(context).reviewCannotOpened);
+      return;
+    }
 
     final InAppReview inAppReview = InAppReview.instance;
     if (await inAppReview.isAvailable()) {

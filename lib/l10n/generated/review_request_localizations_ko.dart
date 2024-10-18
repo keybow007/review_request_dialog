@@ -20,4 +20,7 @@ class ReviewRequestLocalizationsKo extends ReviewRequestLocalizations {
 
   @override
   String get noMoreDisplay => '다음부터 보이지 않음';
+
+  @override
+  String get reviewCannotOpened => '앱 스토어에 접속하는 데 실패했습니다. 인터넷 연결을 확인한 후 다시 시도해 주세요.';
 }

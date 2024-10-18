@@ -20,4 +20,7 @@ class ReviewRequestLocalizationsJa extends ReviewRequestLocalizations {
 
   @override
   String get noMoreDisplay => '次回以降表示しない';
+
+  @override
+  String get reviewCannotOpened => 'アプリストアへのアクセスに失敗しました。お手数ですが、インターネットへの接続をご確認の上再度行ってください。';
 }

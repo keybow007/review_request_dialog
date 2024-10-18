@@ -20,6 +20,9 @@ class ReviewRequestLocalizationsZh extends ReviewRequestLocalizations {
 
   @override
   String get noMoreDisplay => '不再显示';
+
+  @override
+  String get reviewCannotOpened => '无法访问 App Store。请检查您的互联网连接，然后重试。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -40,6 +43,9 @@ class ReviewRequestLocalizationsZhHans extends ReviewRequestLocalizationsZh {
 
   @override
   String get noMoreDisplay => '不再显示';
+
+  @override
+  String get reviewCannotOpened => '无法访问 App Store。请检查您的互联网连接，然后重试。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -60,4 +66,7 @@ class ReviewRequestLocalizationsZhHant extends ReviewRequestLocalizationsZh {
 
   @override
   String get noMoreDisplay => '不再顯示';
+
+  @override
+  String get reviewCannotOpened => '無法存取 App Store。請檢查您的網路連線，然後再試一次。';
 }

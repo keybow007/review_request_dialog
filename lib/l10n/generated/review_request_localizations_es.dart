@@ -20,4 +20,7 @@ class ReviewRequestLocalizationsEs extends ReviewRequestLocalizations {
 
   @override
   String get noMoreDisplay => 'No volver a mostrar';
+
+  @override
+  String get reviewCannotOpened => 'El acceso a la App Store ha fallado. Por favor, compruebe su conexión a internet e inténtelo de nuevo.';
 }
