@@ -65,15 +65,18 @@ import 'review_request_localizations_zh.dart';
 /// be consistent with the languages listed in the ReviewRequestLocalizations.supportedLocales
 /// property.
 abstract class ReviewRequestLocalizations {
-  ReviewRequestLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  ReviewRequestLocalizations(String locale)
+      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
   static ReviewRequestLocalizations of(BuildContext context) {
-    return Localizations.of<ReviewRequestLocalizations>(context, ReviewRequestLocalizations)!;
+    return Localizations.of<ReviewRequestLocalizations>(
+        context, ReviewRequestLocalizations)!;
   }
 
-  static const LocalizationsDelegate<ReviewRequestLocalizations> delegate = _ReviewRequestLocalizationsDelegate();
+  static const LocalizationsDelegate<ReviewRequestLocalizations> delegate =
+      _ReviewRequestLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -85,7 +88,8 @@ abstract class ReviewRequestLocalizations {
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
-  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
     delegate,
     GlobalMaterialLocalizations.delegate,
     GlobalCupertinoLocalizations.delegate,
@@ -140,47 +144,56 @@ abstract class ReviewRequestLocalizations {
   String get reviewCannotOpened;
 }
 
-class _ReviewRequestLocalizationsDelegate extends LocalizationsDelegate<ReviewRequestLocalizations> {
+class _ReviewRequestLocalizationsDelegate
+    extends LocalizationsDelegate<ReviewRequestLocalizations> {
   const _ReviewRequestLocalizationsDelegate();
 
   @override
   Future<ReviewRequestLocalizations> load(Locale locale) {
-    return SynchronousFuture<ReviewRequestLocalizations>(lookupReviewRequestLocalizations(locale));
+    return SynchronousFuture<ReviewRequestLocalizations>(
+        lookupReviewRequestLocalizations(locale));
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['en', 'es', 'ja', 'ko', 'zh'].contains(locale.languageCode);
+  bool isSupported(Locale locale) =>
+      <String>['en', 'es', 'ja', 'ko', 'zh'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_ReviewRequestLocalizationsDelegate old) => false;
 }
 
 ReviewRequestLocalizations lookupReviewRequestLocalizations(Locale locale) {
-
   // Lookup logic when language+script codes are specified.
   switch (locale.languageCode) {
-    case 'zh': {
-  switch (locale.scriptCode) {
-    case 'Hans': return ReviewRequestLocalizationsZhHans();
-case 'Hant': return ReviewRequestLocalizationsZhHant();
-   }
-  break;
-   }
+    case 'zh':
+      {
+        switch (locale.scriptCode) {
+          case 'Hans':
+            return ReviewRequestLocalizationsZhHans();
+          case 'Hant':
+            return ReviewRequestLocalizationsZhHant();
+        }
+        break;
+      }
   }
 
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'en': return ReviewRequestLocalizationsEn();
-    case 'es': return ReviewRequestLocalizationsEs();
-    case 'ja': return ReviewRequestLocalizationsJa();
-    case 'ko': return ReviewRequestLocalizationsKo();
-    case 'zh': return ReviewRequestLocalizationsZh();
+    case 'en':
+      return ReviewRequestLocalizationsEn();
+    case 'es':
+      return ReviewRequestLocalizationsEs();
+    case 'ja':
+      return ReviewRequestLocalizationsJa();
+    case 'ko':
+      return ReviewRequestLocalizationsKo();
+    case 'zh':
+      return ReviewRequestLocalizationsZh();
   }
 
   throw FlutterError(
-    'ReviewRequestLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
-    'an issue with the localizations generation tool. Please file an issue '
-    'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.'
-  );
+      'ReviewRequestLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+      'an issue with the localizations generation tool. Please file an issue '
+      'on GitHub with a reproducible sample app and the gen-l10n configuration '
+      'that was used.');
 }

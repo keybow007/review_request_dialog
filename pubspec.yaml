@@ -1,6 +1,6 @@
 name: review_request_dialog
 description: "A new Flutter package project."
-version: 0.5.0
+version: 0.7.0
 homepage:
 
 environment:
@@ -15,7 +15,15 @@ dependencies:
     sdk: flutter
   intl: any
 
-  awesome_dialog: ^3.2.1
+  #TODO[5.3.3]Android16KB対応が失敗するのは、awesome_dialogが原因
+  # => pub.devがアップデートされないので、Githubにあるmasterを使う
+  # https://github.com/marcos930807/awesomeDialogs/issues/149#issuecomment-3280462348
+  #awesome_dialog: ^3.2.1
+  awesome_dialog:
+    git:
+      url: https://github.com/suhail-121/awesomeDialogs.git
+      ref: master
+
   shared_preferences: "2.2.3"
   auto_size_text: ^3.0.0
   animate_do: ^3.3.4

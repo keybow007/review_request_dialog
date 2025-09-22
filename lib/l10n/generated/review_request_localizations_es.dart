@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'review_request_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -10,7 +12,8 @@ class ReviewRequestLocalizationsEs extends ReviewRequestLocalizations {
   String get title => '¡Gracias por su apoyo!';
 
   @override
-  String get desc => '¡Gracias por usar nuestra aplicación! Si le gusta nuestra aplicación, por favor, califíquela. \\n\\nSus amables comentarios nos animan a seguir desarrollando la aplicación. \\n\\nAdemás, no dude en compartir sus opiniones y comentarios. Los utilizaremos para mejorar la aplicación y ofrecerle una mejor experiencia. \\n¡Gracias por su colaboración!';
+  String get desc =>
+      '¡Gracias por usar nuestra aplicación! Si le gusta nuestra aplicación, por favor, califíquela. \\n\\nSus amables comentarios nos animan a seguir desarrollando la aplicación. \\n\\nAdemás, no dude en compartir sus opiniones y comentarios. Los utilizaremos para mejorar la aplicación y ofrecerle una mejor experiencia. \\n¡Gracias por su colaboración!';
 
   @override
   String get goReview => 'Calificar';
@@ -22,5 +25,6 @@ class ReviewRequestLocalizationsEs extends ReviewRequestLocalizations {
   String get noMoreDisplay => 'No volver a mostrar';
 
   @override
-  String get reviewCannotOpened => 'El acceso a la App Store ha fallado. Por favor, compruebe su conexión a internet e inténtelo de nuevo.';
+  String get reviewCannotOpened =>
+      'El acceso a la App Store ha fallado. Por favor, compruebe su conexión a internet e inténtelo de nuevo.';
 }

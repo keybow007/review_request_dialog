@@ -54,8 +54,8 @@ class _MyHomePageState extends State<MyHomePage> {
       context: context,
       iOSAppStoreId: "6730112960",
       isIncrement: false,
-      launchCountIntervals: 5,
-      noMoreDisplayEnabled: false,
+      launchCountIntervals: 1,
+      noMoreDisplayEnabled: true,
     );
 
   }
