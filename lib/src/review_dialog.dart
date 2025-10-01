@@ -24,7 +24,7 @@ class ReviewRequestDialog {
       dismissOnBackKeyPress: false,
       dismissOnTouchOutside: false,
       dialogBackgroundColor:
-          backgroundColor ?? Theme.of(context).dialogBackgroundColor,
+          backgroundColor ?? DialogTheme.of(context).backgroundColor,
       dialogType: DialogType.info,
       body: Column(
         children: [
