@@ -13,7 +13,7 @@ class ReviewRequestLocalizationsZh extends ReviewRequestLocalizations {
 
   @override
   String get desc =>
-      '感谢您一直使用我们的应用程序！如果您喜欢我们的应用程序，请给我们评分。\\n\\n 您的宝贵意见是我们继续开发应用程序的动力！\\n\\n 此外，欢迎您提出任何意见或建议。我们将利用您的反馈来改进应用程序，为您提供更好的体验。\\n 感谢您的支持！';
+      '感谢您一直使用我们的应用程序！如果您喜欢我们的应用程序，请给我们评分。\n\n您的宝贵意见是我们继续开发应用程序的动力！\n\n此外，欢迎您提出任何意见或建议。我们将利用您的反馈来改进应用程序，为您提供更好的体验。\n感谢您的支持！';
 
   @override
   String get goReview => '评价';
@@ -37,7 +37,7 @@ class ReviewRequestLocalizationsZhHans extends ReviewRequestLocalizationsZh {
 
   @override
   String get desc =>
-      '感谢您一直使用我们的应用程序！如果您喜欢我们的应用程序，请给我们评分。\\n\\n 您的宝贵意见是我们继续开发应用程序的动力！\\n\\n 此外，欢迎您提出任何意见或建议。我们将利用您的反馈来改进应用程序，为您提供更好的体验。\\n 感谢您的支持！';
+      '感谢您一直使用我们的应用程序！如果您喜欢我们的应用程序，请给我们评分。\n\n您的宝贵意见是我们继续开发应用程序的动力！\n\n此外，欢迎您提出任何意见或建议。我们将利用您的反馈来改进应用程序，为您提供更好的体验。\n感谢您的支持！';
 
   @override
   String get goReview => '评价';
@@ -61,7 +61,7 @@ class ReviewRequestLocalizationsZhHant extends ReviewRequestLocalizationsZh {
 
   @override
   String get desc =>
-      '感謝您一直使用我們的應用程式！如果您喜歡我們的應用程式，請給我們評分。\\n\\n 您的寶貴意見是我們繼續開發應用程式的動力！\\n\\n 此外，歡迎您提出任何意見或建議。我們將利用您的回饋來改進應用程式，為您提供更好的體驗。\\n 感謝您的支持！';
+      '感謝您一直使用我們的應用程式！如果您喜歡我們的應用程式，請給我們評分。\n\n您的寶貴意見是我們繼續開發應用程式的動力！\n\n此外，歡迎您提出任何意見或建議。我們將利用您的回饋來改進應用程式，為您提供更好的體驗。\n感謝您的支持！';
 
   @override
   String get goReview => '評價';
